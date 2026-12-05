@@ -7,6 +7,14 @@ I build small projects in SQL and Python: databases, APIs and dashboards. I writ
 
 *Em português:* Construo projetos pequenos em SQL e Python: bancos de dados, APIs e dashboards. Escrevo cada um para que qualquer pessoa consiga rodar os testes e ler, em palavras simples, o que ele faz e o que ainda não faz.
 
+## SQL practice
+
+| Project | What it does |
+|---|---|
+| [sql-case-studies](https://github.com/juanbezerra1/sql-case-studies) | **SQL, PostgreSQL.** Eighteen business questions on an invented online shop: window functions, recursive queries, time zones, cohorts, funnels. Every answer is worked out twice, in SQL and in plain Python, and every case comes with a plausible query that gets it wrong. |
+
+*Em português:* dezoito perguntas de negócio em PostgreSQL sobre uma loja inventada. Cada resposta é calculada duas vezes, em SQL e em Python puro, e cada caso traz uma consulta errada que parece certa.
+
 ## LabTrack: one invented lab, built in layers
 
 An invented lab (people, scheduled sessions in rooms, equipment with calibration dates, the recordings made) with invented data, built one layer at a time. Each repository has its own tests, which run on GitHub Actions.
